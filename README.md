@@ -5,7 +5,7 @@ A polished, animated analytics dashboard that visualizes sales data with a respo
 > **Live demo:** https://nova-dashboard-rose.vercel.app
 > **Backend repo:** https://github.com/lumikora22/sales-analytics-api
 
-<!-- GIF of the dashboard in action goes here — record a short walkthrough (theme toggle, date range, naive/optimized tabs, products table + drawer) and drop it at the top. -->
+![Nova dashboard walkthrough](docs/demo.gif)
 
 ---
 
@@ -33,7 +33,9 @@ A polished, animated analytics dashboard that visualizes sales data with a respo
 3. **Products** (`/dashboard/products`) — sortable/filterable/paginated table of mock products; row click opens an animated drawer with a per-product breakdown. Explicitly labeled **Demo data** in the UI — the backend has no products endpoint, and this dashboard doesn't pretend otherwise.
 4. **Dark / light mode** — persisted preference, smooth transition.
 
-<!-- Screenshots: light mode dashboard, dark mode dashboard, products table -->
+| Landing | Dashboard (light) | Dashboard (dark) | Products |
+|---|---|---|---|
+| ![Landing](docs/landing.png) | ![Dashboard light](docs/dashboard-light.png) | ![Dashboard dark](docs/dashboard-dark.png) | ![Products](docs/products.png) |
 
 ---
 
